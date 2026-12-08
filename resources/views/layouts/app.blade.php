@@ -8,7 +8,7 @@
 
     <link rel="icon" type="image/x-icon" href="/favicon.ico" />
 
-    
+
     <link rel="stylesheet" href="{{ asset('css/app.css') }}">
 </head>
 <body>
@@ -22,6 +22,7 @@
 
                 @if (auth()->user()->is_admin)
                     <a class="entete__lien" href="{{ route('admin.creneaux.index') }}">Admin</a>
+                    <a class="entete__lien" href="{{ route('admin.reservations.index') }}">Admin réservations</a>
                 @endif
 
                 <form method="POST" action="{{ route('logout') }}">

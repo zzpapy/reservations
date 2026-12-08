@@ -1,6 +1,7 @@
 <?php
 
 use App\Http\Controllers\AdminCreneauController;
+use App\Http\Controllers\AdminReservationController;
 use App\Http\Controllers\AuthController;
 use App\Http\Controllers\CreneauController;
 use App\Http\Controllers\ReservationController;
@@ -40,4 +41,7 @@ Route::middleware(['auth', EnsureUserIsAdmin::class])
         Route::get('/creneaux', [AdminCreneauController::class, 'index'])->name('creneaux.index');
         Route::post('/creneaux', [AdminCreneauController::class, 'store'])->name('creneaux.store');
         Route::delete('/creneaux/{creneau}', [AdminCreneauController::class, 'destroy'])->name('creneaux.destroy');
+
+        Route::get('/reservations', [AdminReservationController::class, 'index'])->name('reservations.index');
+        Route::delete('/reservations/{reservation}', [AdminReservationController::class, 'destroy'])->name('reservations.destroy');
     });
