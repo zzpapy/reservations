@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Réservations - client API</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="entete">
+        <span class="entete__titre">Réservations (client API)</span>
+        <button type="button" id="deconnexion" class="bouton bouton--gris cache">Se déconnecter</button>
+    </header>
+
+    <main class="conteneur">
+        <p id="message" class="message cache"></p>
+
+        <section id="connexion" class="carte">
+            <h1>Connexion</h1>
+            <form id="formulaire-connexion" class="formulaire">
+                <label for="email">E-mail</label>
+                <input type="email" id="email" name="email" placeholder="ton@email.fr" autocomplete="username" required>
+
+                <label for="password">Mot de passe</label>
+                <input type="password" id="password" name="password" placeholder="Ton mot de passe" autocomplete="current-password" required>
+
+                <button type="submit" class="bouton">Se connecter</button>
+            </form>
+        </section>
+
+        <div id="appli" class="cache">
+            <section>
+                <h1>Créneaux</h1>
+                <ul id="creneaux" class="liste"></ul>
+            </section>
+
+            <section>
+                <h1>Mes réservations</h1>
+                <ul id="reservations" class="liste"></ul>
+            </section>
+        </div>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>

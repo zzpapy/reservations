@@ -1,0 +1,142 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    background: #f4f5f7;
+    color: #1f2933;
+}
+
+.cache {
+    display: none !important;
+}
+
+.entete {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 16px 32px;
+    background: #ffffff;
+    border-bottom: 1px solid #e4e7eb;
+}
+
+.entete__titre {
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.conteneur {
+    max-width: 760px;
+    margin: 32px auto;
+    padding: 0 16px;
+}
+
+h1 {
+    font-size: 28px;
+    margin: 32px 0 16px;
+}
+
+.carte {
+    background: #ffffff;
+    border: 1px solid #e4e7eb;
+    border-radius: 8px;
+    padding: 8px 24px 24px;
+}
+
+.formulaire {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    max-width: 360px;
+}
+
+.formulaire input {
+    padding: 10px 12px;
+    border: 1px solid #cbd2d9;
+    border-radius: 6px;
+    font-size: 16px;
+}
+
+.formulaire .bouton {
+    margin-top: 12px;
+}
+
+.message {
+    padding: 12px 16px;
+    border-radius: 6px;
+    background: #dcfce7;
+    color: #166534;
+}
+
+.message--erreur {
+    background: #fee2e2;
+    color: #991b1b;
+}
+
+.liste {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.liste__element {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 14px 20px;
+    background: #ffffff;
+    border: 1px solid #e4e7eb;
+    border-radius: 8px;
+}
+
+.actions {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.etat {
+    color: #6b7280;
+}
+
+.etat--moi {
+    color: #15803d;
+    font-weight: 700;
+}
+
+.bouton {
+    padding: 10px 18px;
+    border: 0;
+    border-radius: 6px;
+    background: #2563eb;
+    color: #ffffff;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.bouton:hover {
+    background: #1d4ed8;
+}
+
+.bouton--danger {
+    background: #dc2626;
+}
+
+.bouton--danger:hover {
+    background: #b91c1c;
+}
+
+.bouton--gris {
+    background: #e5e7eb;
+    color: #1f2933;
+}
+
+.bouton--gris:hover {
+    background: #d1d5db;
+}
