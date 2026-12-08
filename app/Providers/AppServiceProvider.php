@@ -3,6 +3,9 @@
 namespace App\Providers;
 
 use App\Models\User;
+use Dedoc\Scramble\Scramble;
+use Dedoc\Scramble\Support\Generator\OpenApi;
+use Dedoc\Scramble\Support\Generator\SecurityScheme;
 use Illuminate\Support\Facades\Gate;
 use Illuminate\Support\ServiceProvider;
 
@@ -25,6 +28,12 @@ class AppServiceProvider extends ServiceProvider
         // seuls les administrateurs connectes peuvent voir /docs/api.
         Gate::define('viewApiDocs', function (?User $user) {
             return (bool) $user?->is_admin;
+        });
+
+        // Scramble : declare l'authentification par token (Bearer) pour que
+        // la doc propose un champ « token » et l'envoie avec les requetes.
+        Scramble::afterOpenApiGenerated(function (OpenApi $openApi) {
+            $openApi->secure(SecurityScheme::http('bearer'));
         });
     }
 }
