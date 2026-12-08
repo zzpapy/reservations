@@ -23,11 +23,9 @@ class AuthController extends Controller
             'password' => ['required', 'string', 'min:8', 'confirmed'],
         ]);
 
-        $user = User::create($donnees);
+        User::create($donnees);
 
-       
-
-        return redirect()->route('auth.login');
+        return redirect()->route('login')->with('succes', 'Compte créé, connecte-toi.');
     }
 
     public function showLogin(): View
