@@ -25,7 +25,7 @@ class AuthController extends Controller
 
         $user = User::create($donnees);
 
-        Auth::login($user);
+       
 
         return redirect()->route('auth.login');
     }
