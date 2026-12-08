@@ -20,6 +20,10 @@
                 <span class="entete__utilisateur">{{ auth()->user()->name }}</span>
                 <a class="entete__lien" href="{{ route('reservations.index') }}">Mes réservations</a>
 
+                @if (auth()->user()->is_admin)
+                    <a class="entete__lien" href="{{ route('admin.creneaux.index') }}">Admin</a>
+                @endif
+
                 <form method="POST" action="{{ route('logout') }}">
                     @csrf
                     <button type="submit" class="bouton bouton--secondaire">Se déconnecter</button>

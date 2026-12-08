@@ -1,8 +1,10 @@
 <?php
 
+use App\Http\Controllers\AdminCreneauController;
 use App\Http\Controllers\AuthController;
 use App\Http\Controllers\CreneauController;
 use App\Http\Controllers\ReservationController;
+use App\Http\Middleware\EnsureUserIsAdmin;
 use Illuminate\Support\Facades\Route;
 
 Route::get('/', function () {
@@ -29,3 +31,13 @@ Route::middleware('auth')->group(function () {
     Route::delete('/reservations/{reservation}', [ReservationController::class, 'destroy'])
         ->name('reservations.destroy');
 });
+
+// Administration : connecté ET admin (middleware EnsureUserIsAdmin)
+Route::middleware(['auth', EnsureUserIsAdmin::class])
+    ->prefix('admin')
+    ->name('admin.')
+    ->group(function () {
+        Route::get('/creneaux', [AdminCreneauController::class, 'index'])->name('creneaux.index');
+        Route::post('/creneaux', [AdminCreneauController::class, 'store'])->name('creneaux.store');
+        Route::delete('/creneaux/{creneau}', [AdminCreneauController::class, 'destroy'])->name('creneaux.destroy');
+    });
