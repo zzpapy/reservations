@@ -19,7 +19,12 @@
 
                 @if ($creneau->reservation)
                     @if (auth()->check() && $creneau->reservation->user_id == auth()->id())
-                        <span class="etat etat--moi">Réservé par vous</span>
+                        <form method="POST" action="{{ route('reservations.destroy', $creneau->reservation) }}">
+                            @csrf
+                            @method('DELETE')
+                            <span class="etat etat--moi">Réservé par vous</span>
+                            <button type="submit" class="bouton bouton--danger">Annuler</button>
+                        </form>
                     @else
                         <span class="etat">Réservé</span>
                     @endif
