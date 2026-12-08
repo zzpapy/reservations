@@ -27,7 +27,7 @@ class AuthController extends Controller
 
         Auth::login($user);
 
-        return redirect()->route('creneaux.index');
+        return redirect()->route('auth.login');
     }
 
     public function showLogin(): View
