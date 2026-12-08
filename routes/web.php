@@ -9,7 +9,7 @@ Route::get('/', function () {
     return view('welcome');
 });
 
-Route::get('/creneaux', [CreneauController::class, 'index'])->name('creneaux.index');
+Route::get('/', [CreneauController::class, 'index'])->name('creneaux.index');
 
 Route::middleware('guest')->group(function () {
     Route::get('/inscription', [AuthController::class, 'showRegister'])->name('register');
