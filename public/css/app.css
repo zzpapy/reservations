@@ -1,0 +1,173 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: system-ui, sans-serif;
+    background: #f5f6f8;
+    color: #1f2933;
+}
+
+a {
+    color: #2563eb;
+}
+
+.entete {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 24px;
+    background: #ffffff;
+    border-bottom: 1px solid #e0e4e8;
+}
+
+.entete__titre {
+    font-weight: bold;
+    font-size: 1.2rem;
+    text-decoration: none;
+    color: #1f2933;
+}
+
+.entete__nav {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.entete__nav form {
+    margin: 0;
+}
+
+.entete__utilisateur {
+    margin-right: 8px;
+    color: #6b7280;
+}
+
+.entete__lien {
+    padding: 8px 14px;
+    border-radius: 6px;
+    background: #e5e7eb;
+    color: #1f2933;
+    text-decoration: none;
+    font-size: 0.95rem;
+}
+
+.entete__lien:hover {
+    background: #d1d5db;
+}
+
+.contenu {
+    max-width: 640px;
+    margin: 32px auto;
+    padding: 0 16px;
+}
+
+.liste {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.liste__element {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 16px;
+    margin-bottom: 8px;
+    background: #ffffff;
+    border: 1px solid #e0e4e8;
+    border-radius: 8px;
+}
+
+.liste__element form {
+    margin: 0;
+}
+
+.etat {
+    color: #6b7280;
+}
+
+.etat--moi {
+    color: #15803d;
+    font-weight: bold;
+}
+
+.bouton {
+    padding: 8px 14px;
+    border: none;
+    border-radius: 6px;
+    background: #2563eb;
+    color: #ffffff;
+    cursor: pointer;
+    font-size: 0.95rem;
+}
+
+.bouton:hover {
+    background: #1d4ed8;
+}
+
+.bouton--secondaire {
+    background: #e5e7eb;
+    color: #1f2933;
+}
+
+.bouton--secondaire:hover {
+    background: #d1d5db;
+}
+
+.bouton--danger {
+    background: #dc2626;
+}
+
+.bouton--danger:hover {
+    background: #b91c1c;
+}
+
+.message {
+    padding: 10px 14px;
+    border-radius: 6px;
+    margin-bottom: 16px;
+}
+
+.message--succes {
+    background: #dcfce7;
+    color: #166534;
+}
+
+.message--erreur {
+    background: #fee2e2;
+    color: #991b1b;
+}
+
+.formulaire {
+    background: #ffffff;
+    padding: 24px;
+    border: 1px solid #e0e4e8;
+    border-radius: 8px;
+}
+
+.champ {
+    margin-bottom: 16px;
+}
+
+.champ label {
+    display: block;
+    margin-bottom: 4px;
+    font-weight: 600;
+}
+
+.champ input {
+    width: 100%;
+    padding: 8px 10px;
+    border: 1px solid #cbd2d9;
+    border-radius: 6px;
+    font-size: 1rem;
+}
+
+.champ__erreur {
+    margin: 4px 0 0;
+    color: #b91c1c;
+    font-size: 0.9rem;
+}
