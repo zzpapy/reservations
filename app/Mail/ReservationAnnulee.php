@@ -30,6 +30,7 @@ class ReservationAnnulee extends Mailable
     {
         return new Content(
             view: 'emails.reservation-annulee',
+            text: 'emails.reservation-annulee-text',
         );
     }
 }
